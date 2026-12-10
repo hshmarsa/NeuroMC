@@ -1,0 +1,554 @@
+{
+ "n_runs": 78,
+ "n_substreams": 549755813888,
+ "n_wrapped_offsets": 60,
+ "overlapping_pairs": [],
+ "runs": [
+  {
+   "run": "best_S31",
+   "offset": 7010000000000,
+   "N": 10000000,
+   "start_mod_2^39": 412930233344,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "best_none",
+   "offset": 7000000000000,
+   "N": 10000000,
+   "start_mod_2^39": 402930233344,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "nosample_S10",
+   "offset": 230000000000,
+   "N": 10000000,
+   "start_mod_2^39": 230000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "nosample_S19",
+   "offset": 240000000000,
+   "N": 10000000,
+   "start_mod_2^39": 240000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "nosample_S31",
+   "offset": 250000000000,
+   "N": 10000000,
+   "start_mod_2^39": 250000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "nosample_S5",
+   "offset": 220000000000,
+   "N": 10000000,
+   "start_mod_2^39": 220000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "nosample_none",
+   "offset": 210000000000,
+   "N": 10000000,
+   "start_mod_2^39": 210000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "pilot_S10",
+   "offset": 30000000000,
+   "N": 1000000,
+   "start_mod_2^39": 30000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "pilot_S19",
+   "offset": 40000000000,
+   "N": 1000000,
+   "start_mod_2^39": 40000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "pilot_S31",
+   "offset": 50000000000,
+   "N": 1000000,
+   "start_mod_2^39": 50000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "pilot_S5",
+   "offset": 20000000000,
+   "N": 1000000,
+   "start_mod_2^39": 20000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "pilot_none",
+   "offset": 10000000000,
+   "N": 1000000,
+   "start_mod_2^39": 10000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "prod_S10",
+   "offset": 130000000000,
+   "N": 30000000,
+   "start_mod_2^39": 130000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "prod_S19",
+   "offset": 140000000000,
+   "N": 30000000,
+   "start_mod_2^39": 140000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "prod_S31",
+   "offset": 150000000000,
+   "N": 30000000,
+   "start_mod_2^39": 150000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "prod_S5",
+   "offset": 120000000000,
+   "N": 30000000,
+   "start_mod_2^39": 120000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "prod_none",
+   "offset": 110000000000,
+   "N": 100000000,
+   "start_mod_2^39": 110000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "convergence_S19",
+   "offset": 510000000000,
+   "N": 20000000,
+   "start_mod_2^39": 510000000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "vr_none_analog",
+   "offset": 2010000000000,
+   "N": 20000000,
+   "start_mod_2^39": 360732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_none_implicit",
+   "offset": 2020000000000,
+   "N": 20000000,
+   "start_mod_2^39": 370732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_none_split_r1.3",
+   "offset": 2030000000000,
+   "N": 2000000,
+   "start_mod_2^39": 380732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_none_split_r1.5",
+   "offset": 2040000000000,
+   "N": 2000000,
+   "start_mod_2^39": 390732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_none_split_r1.8",
+   "offset": 2050000000000,
+   "N": 2000000,
+   "start_mod_2^39": 400732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_none_split_r1.5+implicit",
+   "offset": 2060000000000,
+   "N": 2000000,
+   "start_mod_2^39": 410732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_none_srcbias_sector",
+   "offset": 2070000000000,
+   "N": 20000000,
+   "start_mod_2^39": 420732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_none_srcbias_sector+split_r1.5",
+   "offset": 2080000000000,
+   "N": 2000000,
+   "start_mod_2^39": 430732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S19_analog",
+   "offset": 2090000000000,
+   "N": 6000000,
+   "start_mod_2^39": 440732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S19_implicit",
+   "offset": 2100000000000,
+   "N": 6000000,
+   "start_mod_2^39": 450732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S19_split_r1.3",
+   "offset": 2110000000000,
+   "N": 600000,
+   "start_mod_2^39": 460732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S19_split_r1.5",
+   "offset": 2120000000000,
+   "N": 600000,
+   "start_mod_2^39": 470732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S19_split_r1.8",
+   "offset": 2130000000000,
+   "N": 600000,
+   "start_mod_2^39": 480732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S19_split_r1.5+implicit",
+   "offset": 2140000000000,
+   "N": 600000,
+   "start_mod_2^39": 490732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S19_srcbias_sector",
+   "offset": 2150000000000,
+   "N": 6000000,
+   "start_mod_2^39": 500732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S19_srcbias_sector+split_r1.5",
+   "offset": 2160000000000,
+   "N": 600000,
+   "start_mod_2^39": 510732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S31_analog",
+   "offset": 2170000000000,
+   "N": 6000000,
+   "start_mod_2^39": 520732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S31_implicit",
+   "offset": 2180000000000,
+   "N": 6000000,
+   "start_mod_2^39": 530732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S31_split_r1.3",
+   "offset": 2190000000000,
+   "N": 600000,
+   "start_mod_2^39": 540732558336,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S31_split_r1.5",
+   "offset": 2200000000000,
+   "N": 600000,
+   "start_mod_2^39": 976744448,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S31_split_r1.8",
+   "offset": 2210000000000,
+   "N": 600000,
+   "start_mod_2^39": 10976744448,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S31_split_r1.5+implicit",
+   "offset": 2220000000000,
+   "N": 600000,
+   "start_mod_2^39": 20976744448,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S31_srcbias_sector",
+   "offset": 2230000000000,
+   "N": 6000000,
+   "start_mod_2^39": 30976744448,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "vr_S31_srcbias_sector+split_r1.5",
+   "offset": 2240000000000,
+   "N": 600000,
+   "start_mod_2^39": 40976744448,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_none_ref",
+   "offset": 4010000000000,
+   "N": 30000000,
+   "start_mod_2^39": 161709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_none_rT_0.025",
+   "offset": 4020000000000,
+   "N": 30000000,
+   "start_mod_2^39": 171709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_none_rT_0.10",
+   "offset": 4030000000000,
+   "N": 30000000,
+   "start_mod_2^39": 181709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_none_lab_iso",
+   "offset": 4040000000000,
+   "N": 30000000,
+   "start_mod_2^39": 191709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_none_bpe_0.95",
+   "offset": 4050000000000,
+   "N": 30000000,
+   "start_mod_2^39": 201709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_none_bpe_1.05",
+   "offset": 4060000000000,
+   "N": 30000000,
+   "start_mod_2^39": 211709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_none_no_cd_hatch",
+   "offset": 4070000000000,
+   "N": 30000000,
+   "start_mod_2^39": 221709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_none_no_freegas",
+   "offset": 4080000000000,
+   "N": 30000000,
+   "start_mod_2^39": 231709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S19_ref",
+   "offset": 4090000000000,
+   "N": 10000000,
+   "start_mod_2^39": 241709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S19_rT_0.025",
+   "offset": 4100000000000,
+   "N": 10000000,
+   "start_mod_2^39": 251709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S19_rT_0.10",
+   "offset": 4110000000000,
+   "N": 10000000,
+   "start_mod_2^39": 261709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S19_lab_iso",
+   "offset": 4120000000000,
+   "N": 10000000,
+   "start_mod_2^39": 271709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S19_bpe_0.95",
+   "offset": 4130000000000,
+   "N": 10000000,
+   "start_mod_2^39": 281709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S19_bpe_1.05",
+   "offset": 4140000000000,
+   "N": 10000000,
+   "start_mod_2^39": 291709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S19_no_cd_hatch",
+   "offset": 4150000000000,
+   "N": 10000000,
+   "start_mod_2^39": 301709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S19_no_freegas",
+   "offset": 4160000000000,
+   "N": 10000000,
+   "start_mod_2^39": 311709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S31_ref",
+   "offset": 4170000000000,
+   "N": 10000000,
+   "start_mod_2^39": 321709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S31_rT_0.025",
+   "offset": 4180000000000,
+   "N": 10000000,
+   "start_mod_2^39": 331709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S31_rT_0.10",
+   "offset": 4190000000000,
+   "N": 10000000,
+   "start_mod_2^39": 341709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S31_lab_iso",
+   "offset": 4200000000000,
+   "N": 10000000,
+   "start_mod_2^39": 351709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S31_bpe_0.95",
+   "offset": 4210000000000,
+   "N": 10000000,
+   "start_mod_2^39": 361709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S31_bpe_1.05",
+   "offset": 4220000000000,
+   "N": 10000000,
+   "start_mod_2^39": 371709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S31_no_cd_hatch",
+   "offset": 4230000000000,
+   "N": 10000000,
+   "start_mod_2^39": 381709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "sens_S31_no_freegas",
+   "offset": 4240000000000,
+   "N": 10000000,
+   "start_mod_2^39": 391709302784,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "nm_train",
+   "offset": 6000000000000,
+   "N": 3000000,
+   "start_mod_2^39": 502441861120,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "nm_analog",
+   "offset": 6010000000000,
+   "N": 20000000,
+   "start_mod_2^39": 512441861120,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "nm_sector",
+   "offset": 6020000000000,
+   "N": 20000000,
+   "start_mod_2^39": 522441861120,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "nm_learned_D",
+   "offset": 6100000000000,
+   "N": 20000000,
+   "start_mod_2^39": 52686047232,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "nm_learned_T",
+   "offset": 6200000000000,
+   "N": 20000000,
+   "start_mod_2^39": 152686047232,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "checkT_learned_rep1",
+   "offset": 8000000000000,
+   "N": 40000000,
+   "start_mod_2^39": 303418605568,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "checkT_learned_rep2",
+   "offset": 8010000000000,
+   "N": 40000000,
+   "start_mod_2^39": 313418605568,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "checkT_learned_rep3",
+   "offset": 8020000000000,
+   "N": 40000000,
+   "start_mod_2^39": 323418605568,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "checkT_analog_rep1",
+   "offset": 8030000000000,
+   "N": 40000000,
+   "start_mod_2^39": 333418605568,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "checkT_analog_rep2",
+   "offset": 8040000000000,
+   "N": 40000000,
+   "start_mod_2^39": 343418605568,
+   "offset_source": "reconstructed"
+  },
+  {
+   "run": "audit_implicit_none",
+   "offset": 100000000,
+   "N": 100000000,
+   "start_mod_2^39": 100000000,
+   "offset_source": "recorded"
+  },
+  {
+   "run": "audit_split1.5_implicit_none",
+   "offset": 300000000,
+   "N": 20000000,
+   "start_mod_2^39": 300000000,
+   "offset_source": "recorded"
+  }
+ ]
+}

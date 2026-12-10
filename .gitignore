@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.nbc
+*.nbi
+.venv/
+venv/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Local configuration
+.env
+.env.*
+.claude/
+
+# Archives
+*.zip
+
+# Generated locally (not versioned)
+data/processed/
+results/report_tables/
+results/pytest_junit.xml
+results/**/demo_*

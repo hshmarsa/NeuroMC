@@ -1,0 +1,3 @@
+# AI Contributions
+
+Artificial intelligence tools (Claude Code and ChatGPT) were used throughout this project to assist with numerical implementation, code generation, debugging, verification and the explanation of mathematical and physical concepts. They were also used to investigate alternative numerical approaches, identify potential inconsistencies and critically review the simulation results. The modelling assumptions, methodological choices and final conclusions were reviewed and approved by the author.
